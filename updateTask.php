@@ -11,7 +11,7 @@ if($conn->query($sql) == true){
     echo '<script> alert("Se ha actualizado el dato") </script>';
     header('Location: dasboardList.php');
 }else{
-    echo '<script> alert("No se ha podido actualizar el dato") </script>';
+    
     header('Location:dasboardList.php');
 }
 
